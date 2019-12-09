@@ -5,3 +5,15 @@ you understand all scripts
 and structure which are present
 in this repository.
 
+Main purpose of library is
+to speed up development process
+saving the quality.
+
+Many Scripts are present,
+so description on them and
+project structure might be very useful.
+
+Wiki will guide through
+1. Existing Scripts
+2. Project Structure
+3. Advanced Guidelines
