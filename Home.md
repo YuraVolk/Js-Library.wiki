@@ -17,3 +17,7 @@ Wiki will guide through
 1. Existing Scripts
 2. Project Structure
 3. Advanced Guidelines
+
+Note that IE and Babel are disabled.
+After Library completion babel will be
+enabled.
