@@ -20,4 +20,6 @@ Wiki will guide through
 
 Note that IE and Babel are disabled.
 After Library completion babel will be
-enabled.
+enabled. A new milestone will be created,
+and scripts will be fixed for IE, if 
+the need will appear.
