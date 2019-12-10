@@ -5,6 +5,8 @@ Transitions are visible, speed can be
 changed. It is responsive, though
 you will have to reload the page.
 
+> _Definition:_ 3D carousel menu is a 3D carousel where all images can be seen without adjusting opacity.
+
 If you want to create this script by
 your own, follow these steps:
 1. Create item class. Give it function moveTo x; Give it all attributes from img
