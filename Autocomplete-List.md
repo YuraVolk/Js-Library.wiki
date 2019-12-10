@@ -3,7 +3,7 @@
 Autocomplete is very used in forms,
 it provides good user experience.
 Most common usage is country selection.
-> _Definition:_ autocomplete list is script that shows all possible results by first letters of a field. 
+> _Definition:_ autocomplete list is script that shows all possible results by first letters of a form field. 
 
 
 If you want to create this script by
