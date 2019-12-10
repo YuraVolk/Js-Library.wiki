@@ -13,6 +13,11 @@ Many Scripts are present,
 so description on them and
 project structure might be very useful.
 
+If nothing shows, reload page. This
+is connected to build file and
+wepback setup. If even after reload
+nothing shows, create an issue.
+
 Wiki will guide through
 1. Existing Scripts
 2. Project Structure
