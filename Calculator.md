@@ -15,10 +15,14 @@ by your own, follow these steps:
 6. Add function for adding prefix. It should wrap existing operation with passes parameters.
 For example:
 param1 = Math.pow
+
 param2 = ',2'
+
 operations = ["2", '+', "2"]
+
 Result:
 ["Math.pow(", "2", '+', "2", ",2)"]
+
 7. Add evaluate function. Make it check for XSS.
 8. Use eval with join;
 9. Add formatting for operations: format string as you want. Print its content to HTML.
