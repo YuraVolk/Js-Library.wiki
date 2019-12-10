@@ -1,4 +1,4 @@
-## 3D Carousel Script
+## Basic 3 Slide Carousel
 
 This variation of carousel 
 is insanely rare. It was
