@@ -14,6 +14,7 @@ by your own, follow these steps:
 5. Add function for making number negative positive. It should add or remove '-' before number.
 6. Add function for adding prefix. It should wrap existing operation with passes parameters.
 For example:
+
 param1 = Math.pow
 
 param2 = ',2'
