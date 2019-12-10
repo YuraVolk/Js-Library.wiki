@@ -23,4 +23,4 @@ by your own, follow these steps:
 Notes:
 * You may require to track previous mouse position
 
-[Preview](https://yuravolk.github.io/Js-Library-Preview/#ScramblingTextonJS)
+[Preview](https://yuravolk.github.io/Js-Library-Preview/#CustomCanvasColorPickeronJS)
